@@ -63,6 +63,6 @@ It opens the online game, so it is always up to date. Without a connection you c
 
 ## Good to know
 
-- Players' devices connect to each other directly where their networks allow it, so each can see the other's IP address.
+- Players who meet in the open lobby can't see each other's IP address, unless both of them allow direct connections. In a room devices connect directly, so the people you play there can see yours. You can change both under **Friends**.
 - Everyone who has the game open sees who else is there, by the name they typed.
 - This repository holds the game and its films, not the source code.
