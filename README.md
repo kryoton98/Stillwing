@@ -8,11 +8,11 @@
 
 **[Play it in your browser](https://stillwing.kryoton98.workers.dev)**, free and without an account.
 
-**[Download it for Windows](https://github.com/kryoton98/Stillwing/releases/latest/download/Stillwing-Setup.exe)**, the same game in a window of its own.
+**[Download it for Windows](https://github.com/kryoton98/Stillwing/raw/main/Stillwing-Setup.exe)**, the same game in a window of its own.
 
 | Gameplay teaser | The story |
 | :---: | :---: |
-| [![Gameplay teaser: can you beat 3200?](media/teaser.jpg)](https://github.com/kryoton98/Stillwing/releases/latest/download/stillwing-teaser.mp4) | [![The story: the bird that beat the wind](media/story.jpg)](https://github.com/kryoton98/Stillwing/releases/latest/download/stillwing-story.mp4) |
+| [![Gameplay teaser: can you beat 3200?](media/teaser.jpg)](https://stillwing.kryoton98.workers.dev) | [![The story: the bird that beat the wind](media/story.jpg)](https://stillwing.kryoton98.workers.dev) |
 
 ## The story
 
@@ -54,7 +54,7 @@ Every key can be changed in the game. Gamepads work too, and on a phone the butt
 
 ## Installing it on Windows
 
-1. Download [Stillwing-Setup.exe](https://github.com/kryoton98/Stillwing/releases/latest/download/Stillwing-Setup.exe) (about 110 MB) and open it.
+1. Download [Stillwing-Setup.exe](https://github.com/kryoton98/Stillwing/raw/main/Stillwing-Setup.exe) (about 100 MB) and open it.
 2. Windows may warn about an unknown publisher, because the installer isn't signed. Choose **More info**, then **Run anyway**.
 
 It opens the online game, so it is always up to date. Without a connection you can still play the bots and the levels.
