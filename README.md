@@ -12,7 +12,9 @@
 
 | Gameplay teaser | The story |
 | :---: | :---: |
-| [![Gameplay teaser: can you beat 3200?](media/teaser.jpg)](https://stillwing.kryoton98.workers.dev) | [![The story: the bird that beat the wind](media/story.jpg)](https://stillwing.kryoton98.workers.dev) |
+| [![Gameplay teaser: can you beat 3200?](media/teaser.jpg)](https://github.com/kryoton98/Stillwing/raw/main/films/stillwing-teaser.mp4) | [![The story: the bird that beat the wind](media/story.jpg)](https://github.com/kryoton98/Stillwing/raw/main/films/stillwing-story.mp4) |
+
+Click a picture to download the film, about 40 MB each.
 
 ## The story
 
